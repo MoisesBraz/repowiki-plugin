@@ -1,0 +1,21 @@
+{
+  "name": "repowiki-plugin",
+  "owner": {
+    "name": "Moisés Braz",
+    "email": "moisesmatosbraz3359@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "repowiki",
+      "source": {
+        "source": "github",
+        "repo": "MoisesBraz/repowiki-plugin"
+      },
+      "description": "Convert any code repository into a rich Obsidian-compatible wiki using multi-agent analysis",
+      "version": "1.0.0",
+      "homepage": "https://github.com/coentraojpt/repowiki-plugin",
+      "license": "MIT",
+      "keywords": ["wiki", "documentation", "obsidian", "knowledge-base", "code-analysis"]
+    }
+  ]
+}
